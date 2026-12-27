@@ -2,10 +2,10 @@
 ### Learn Java • Understand OOP • Practice Programming
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Focus-Core%20Java-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Concepts-OOP%20%7C%20Generics%20%7C%20DSA-8B5CF6?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Type-College%20Assignments-16A34A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LANGUAGE-JAVA-orange?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/FOCUS-CORE%20JAVA-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CONCEPTS-OOP%20%7C%20GENERICS%20%7C%20DSA-8B5CF6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/TYPE-COLLEGE%20ASSIGNMENTS-16A34A?style=for-the-badge" />
 </p>
 
 <p align="center">
@@ -108,7 +108,7 @@ The main purpose of this repository is to provide simple, readable, and practica
 
 ## 📚 Programs Included
 
-The repository currently contains 10 Java source files.
+The repository contains 10 Java source files.
 
 | No. | Program File | Main Concept |
 |---:|---|---|
@@ -156,8 +156,6 @@ It implements four constructor variations:
 
 **What you learn:** How Java selects a constructor based on the arguments passed during object creation.
 
----
-
 ### 02. GenericInterfaceDemo.java — Generic Interface & Stack
 
 **Concepts:**
@@ -189,8 +187,6 @@ The program demonstrates the same stack implementation with both Integer and Str
 
 **What you learn:** How generics make Java code reusable and type-specific without creating separate implementations for each data type.
 
----
-
 ### 03. GenericStackDemo.java — Generic Stack Implementation
 
 **Concepts:**
@@ -216,8 +212,6 @@ The main operations include:
 The implementation also checks stack overflow and underflow conditions.
 
 **What you learn:** How stack operations work and how generic programming can be combined with interfaces.
-
----
 
 ### 04. Main.java — Multithreading & Synchronization
 
@@ -253,8 +247,6 @@ The main method creates multiple threads and compares their execution.
 6. Observe the difference in execution order.
 
 **What you learn:** How multiple threads execute concurrently and how synchronization helps prevent simultaneous access to a shared object's synchronized method.
-
----
 
 ### 05. MatrixMultiplication.java — Matrix Multiplication
 
@@ -297,8 +289,6 @@ C[i][j] = \sum_{k=0}^{n-1} A[i][k] \times B[k][j]
 
 **What you learn:** How nested loops are used to perform mathematical operations on two-dimensional arrays.
 
----
-
 ### 06. Shape.java — Method Overloading
 
 **Concepts:**
@@ -325,8 +315,6 @@ The methods calculate:
 
 **What you learn:** How Java supports multiple methods with the same name but different parameter lists.
 
----
-
 ### 07. ShapeDemo.java — Abstraction, Inheritance & Polymorphism
 
 **Concepts:**
@@ -339,8 +327,6 @@ The methods calculate:
 - Coordinate Geometry
 
 This program demonstrates object-oriented programming through geometric shapes.
-
-It contains:
 
 **Point Class**
 
@@ -392,8 +378,6 @@ s = \frac{a+b+c}{2}
 
 **What you learn:** How abstract classes establish a common structure and how different subclasses provide their own implementations of the same abstract method.
 
----
-
 ### 08. StackDemo.java — Browser History Using Stack
 
 **Concepts:**
@@ -444,8 +428,6 @@ The implementation follows the Last In, First Out principle.
 
 **What you learn:** How a stack can be applied to a real-world use case such as browser navigation history.
 
----
-
 ### 09. StringSearch.java — Linear Search in String Array
 
 **Concepts:**
@@ -489,8 +471,6 @@ For an array containing \(n\) strings:
 - Worst Case: \(O(n)\)
 
 **What you learn:** How linear search works and how Java handles case-insensitive String comparisons.
-
----
 
 ### 10. TestBottle.java — Bottle Capacity & Weight Classification
 
@@ -549,8 +529,6 @@ The estimated weight is then classified into three categories:
 ---
 
 ## 🧠 Java Concepts Covered
-
-The repository covers several important Java programming concepts.
 
 ### 1. Object-Oriented Programming
 
@@ -993,7 +971,8 @@ The repository can be extended with additional Java practical programs and advan
   </a>
 </p>
 
-**Repository:**  
+**Repository:**
+
 https://github.com/Sanhita2006/java-clg-assignment-actuall-
 
 ---
